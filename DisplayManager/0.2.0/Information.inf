@@ -22,11 +22,10 @@ OPTIONS
 
     name: Sddm
     description: Enable sddm support
-    active: false
     dependencies:
         @DisplayManagers-Main:Sddm>=0.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

@@ -15,25 +15,22 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Xorg-Server
     description: Enable xorg-server support
-    active: false
     dependencies:
         @XorgBase-Main:Xorg-Server>=0.0.0
     kernelDependencies:
 
     name: Xwayland
     description: Enable xwayland support
-    active: false
     dependencies:
         @XorgBase-Main:Xwayland>=0.0.0
     kernelDependencies:
 
     name: Wayland
     description: Enable wayland support
-    active: false
     dependencies:
         @GraphicsLibraries-Main:Wayland-Protocols>=0.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

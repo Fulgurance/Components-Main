@@ -15,18 +15,16 @@ KERNELDEPENDENCIES
 OPTIONS
     name: I3
     description: Enable i3 support
-    active: false
     dependencies:
         @WindowManagers-Main:I3>=0.0.0
     kernelDependencies:
 
     name: Kwin
     description: Enable kwin support
-    active: false
     dependencies:
         @KdeSoftwares-Main:Kwin>=0.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

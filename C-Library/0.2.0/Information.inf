@@ -17,7 +17,6 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Pass1
     description: Enable the phase 1 of the cross toolchain building
-    active: false
     dependencies:
         @ProgrammingTools-Main:Glibc>=0.0.0(Pass1)
         @ProgrammingTools-Main:Musl>=0.0.0(Pass1)
@@ -25,5 +24,5 @@ OPTIONS
 
 UNIQUEDEPENDENCIES
     @ProgrammingTools-Main:Glibc,@ProgrammingTools-Main:Musl
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

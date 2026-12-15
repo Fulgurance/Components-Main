@@ -15,11 +15,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Grub
     description: Enable grub support
-    active: false
     dependencies:
         @Bootloaders-Main:Grub>=0.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES

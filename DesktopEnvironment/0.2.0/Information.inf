@@ -15,11 +15,10 @@ KERNELDEPENDENCIES
 OPTIONS
     name: Plasma-Desktop
     description: Enable plasma-desktop support
-    active: false
     dependencies:
         @KdeSoftwares-Main:Plasma-Desktop>=0.0.0
     kernelDependencies:
 
 UNIQUEDEPENDENCIES
-UNIQUEOPTIONS
+OPTIONGROUPS
 ALLOWCODEPENDENCIES
