@@ -1,0 +1,26 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    c9eee330c1f8204b2c1bc91f382c687546a2e309f721bce2ac7d344de448c0f12ad42115c27254f938f311fa3e276da29fb78f9032a8da76549c05ffb4efd950
+INDEX
+    id: 0
+    port: Components-Main
+    name: Architecture
+    version: 0.2.0
+    checksum: c9eee330c1f8204b2c1bc91f382c687546a2e309f721bce2ac7d344de448c0f12ad42115c27254f938f311fa3e276da29fb78f9032a8da76549c05ffb4efd950
+    branches:
+        option: ""
+        offset: 0
+        length: 118
+    id: 1
+    port: ArchitectureComponents-Main
+    name: X86
+    version: 0.2.0
+    checksum: 33308251fad88230c3ee746068f45e685be91fecaca4ad943319267d9cbd3d427eca8629ef209abd16a8aeba5ccfd09bb06cc95f818117afae5bdafd197534d3
+    branches:
+BRANCHES
+    software: @ArchitectureComponents-Main:X86
+    requirement: >=0.0.0
+    versions: 0.2.0
+    candidates:
+        1

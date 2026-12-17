@@ -1,0 +1,12 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    c7207f64554cb3e912e1ea48363e00882ae7db2e9e7366f01788b080f5da07be223e16fb781ce2e8c153cc4c4a1a8e8e2aab8caacb7e5031accdaa724a89ce9f
+INDEX
+    id: 0
+    port: Components-Main
+    name: C-Library-Argp-Implementation
+    version: 0.1.0
+    checksum: c7207f64554cb3e912e1ea48363e00882ae7db2e9e7366f01788b080f5da07be223e16fb781ce2e8c153cc4c4a1a8e8e2aab8caacb7e5031accdaa724a89ce9f
+    branches:
+BRANCHES

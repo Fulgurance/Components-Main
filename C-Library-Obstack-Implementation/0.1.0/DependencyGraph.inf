@@ -1,0 +1,12 @@
+FORMATVERSION
+    1
+INFORMATIONCHECKSUM
+    738f1410f18ccaa6a117278284ffd4645bcfe6b9d06b93f1394fbf071c1104cf5ff33d4f6760459286144ed146bc2c3bc9c0002f48b76abbce1db967ef409f4d
+INDEX
+    id: 0
+    port: Components-Main
+    name: C-Library-Obstack-Implementation
+    version: 0.1.0
+    checksum: 738f1410f18ccaa6a117278284ffd4645bcfe6b9d06b93f1394fbf071c1104cf5ff33d4f6760459286144ed146bc2c3bc9c0002f48b76abbce1db967ef409f4d
+    branches:
+BRANCHES
