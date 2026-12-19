@@ -4,7 +4,6 @@ class Target < ISM::ComponentSoftware
         super
 
         recordSelectedKernel
-        updateKernelSymlinks
         updateKernelOptionsDatabase
     end
 
