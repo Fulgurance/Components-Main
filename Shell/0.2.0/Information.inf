@@ -10,16 +10,9 @@ DESCRIPTION
     Virtual installer to set the default shell
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/Shell
-DEPENDENCIES
-KERNELDEPENDENCIES
 OPTIONS
     name: Bash
     description: Enable bash support
     active: true
     dependencies:
         @Shells-Main:Bash>=0.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

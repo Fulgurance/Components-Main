@@ -12,15 +12,9 @@ WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/Timezone
 DEPENDENCIES
         @SystemTimezones-Main:Tzdata>=0.0.0-20231221
-KERNELDEPENDENCIES
 OPTIONS
     name: Europe
     description: Enable europe support
     active: true
     dependencies:
         @SystemTimezones-Main:Europe>=0.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

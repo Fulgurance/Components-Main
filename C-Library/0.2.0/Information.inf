@@ -13,16 +13,11 @@ WEBSITE
 DEPENDENCIES
         @ProgrammingTools-Main:Glibc>=0.0.0
         @ProgrammingTools-Main:Musl>=0.0.0
-KERNELDEPENDENCIES
 OPTIONS
     name: Pass1
     description: Enable the phase 1 of the cross toolchain building
     dependencies:
         @ProgrammingTools-Main:Glibc>=0.0.0(Pass1)
         @ProgrammingTools-Main:Musl>=0.0.0(Pass1)
-    kernelDependencies:
-
 UNIQUEDEPENDENCIES
     @ProgrammingTools-Main:Glibc,@ProgrammingTools-Main:Musl
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

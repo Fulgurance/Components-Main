@@ -10,51 +10,38 @@ DESCRIPTION
     Virtual installer to set the default file systems
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/FileSystem
-DEPENDENCIES
-KERNELDEPENDENCIES
 OPTIONS
     name: Bcachefs-Progs
     description: Enable bcachefs-progs support
     dependencies:
         @FileSystems-Main:Bcachefs-Progs>=0.0.0
-    kernelDependencies:
 
     name: Btrfs-Progs
     description: Enable btrsf-progs support
     dependencies:
         @FileSystems-Main:Btrfs-Progs>=0.0.0
-    kernelDependencies:
 
     name: Dosfstools
     description: Enable dosfstools support
     dependencies:
         @FileSystems-Main:Dosfstools>=0.0.0
-    kernelDependencies:
 
     name: E2fsprogs
     description: Enable e2fsprogs support
     dependencies:
         @FileSystems-Main:E2fsprogs>=0.0.0
-    kernelDependencies:
 
     name: Lvm2
     description: Enable lvm2 support
     dependencies:
         @FileSystems-Main:Lvm2>=0.0.0
-    kernelDependencies:
 
     name: Ntfs-3g
     description: Enable ntfs-3g support
     dependencies:
         @FileSystems-Main:Ntfs-3g>=0.0.0
-    kernelDependencies:
 
     name: Squashfs-Tools
     description: Enable squashfs support
     dependencies:
         @FileSystems-Main:Squashfs-Tools>=0.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

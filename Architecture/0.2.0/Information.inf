@@ -12,9 +12,5 @@ WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/Architecture
 DEPENDENCIES
         @ArchitectureComponents-Main:X86>=0.0.0
-KERNELDEPENDENCIES
-OPTIONS
 UNIQUEDEPENDENCIES
     @ArchitectureComponents-Main:X86
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

@@ -10,22 +10,14 @@ DESCRIPTION
     Virtual installer to set the default DisplayManager
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/DisplayManager
-DEPENDENCIES
-KERNELDEPENDENCIES
 OPTIONS
     name: Display-Manager-Init
     description: Enable display-manager-init support
     active: true
     dependencies:
         @DisplayManagers-Main:Display-Manager-Init>=0.0.0
-    kernelDependencies:
 
     name: Sddm
     description: Enable sddm support
     dependencies:
         @DisplayManagers-Main:Sddm>=0.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

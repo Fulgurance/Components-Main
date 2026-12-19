@@ -10,15 +10,8 @@ DESCRIPTION
     Virtual installer to set the default desktop environment
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/DesktopEnvironment
-DEPENDENCIES
-KERNELDEPENDENCIES
 OPTIONS
     name: Plasma-Desktop
     description: Enable plasma-desktop support
     dependencies:
         @KdeSoftwares-Main:Plasma-Desktop>=0.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

@@ -10,15 +10,8 @@ DESCRIPTION
     Virtual installer to set the default bootloader
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/Bootloader
-DEPENDENCIES
-KERNELDEPENDENCIES
 OPTIONS
     name: Grub
     description: Enable grub support
     dependencies:
         @Bootloaders-Main:Grub>=0.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

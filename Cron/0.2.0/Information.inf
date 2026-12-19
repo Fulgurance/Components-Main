@@ -10,15 +10,8 @@ DESCRIPTION
     Virtual installer to set the default cron
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/Cron
-DEPENDENCIES
-KERNELDEPENDENCIES
 OPTIONS
     name: Cronie
     description: Enable cronie support
     dependencies:
         @Utilities-Main:Cronie>=1.7.2
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

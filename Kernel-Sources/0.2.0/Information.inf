@@ -13,9 +13,5 @@ WEBSITE
 DEPENDENCIES
         @Kernels-Main:Linux-Kernel-Sources>=0.0.0
         @Kernels-Main:Selinux-Kernel-Sources>=0.0.0
-KERNELDEPENDENCIES
-OPTIONS
 UNIQUEDEPENDENCIES
     @Kernels-Main:Linux-Kernel-Sources,@Kernels-Main:Selinux-Kernel-Sources
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

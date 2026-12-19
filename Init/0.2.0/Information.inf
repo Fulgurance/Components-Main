@@ -10,15 +10,8 @@ DESCRIPTION
     Virtual installer to set the default init system
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/Init
-DEPENDENCIES
-KERNELDEPENDENCIES
 OPTIONS
     name: Openrc
     description: Enable openrc support
     dependencies:
         @InitSystems-Main:Openrc>=0.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

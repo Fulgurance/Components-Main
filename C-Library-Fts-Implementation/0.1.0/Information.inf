@@ -18,8 +18,3 @@ DEPENDENCIES
         if component("@Components-Main:C-Library") selected "@ProgrammingTools-Main:Musl"
             @ProgrammingTools-Main:Musl-Fts>=0.0.0
         end
-KERNELDEPENDENCIES
-OPTIONS
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

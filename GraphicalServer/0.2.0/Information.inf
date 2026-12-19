@@ -10,27 +10,18 @@ DESCRIPTION
     Virtual installer to set the default graphical server
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/GraphicalServer
-DEPENDENCIES
-KERNELDEPENDENCIES
 OPTIONS
     name: Xorg-Server
     description: Enable xorg-server support
     dependencies:
         @XorgBase-Main:Xorg-Server>=0.0.0
-    kernelDependencies:
 
     name: Xwayland
     description: Enable xwayland support
     dependencies:
         @XorgBase-Main:Xwayland>=0.0.0
-    kernelDependencies:
 
     name: Wayland
     description: Enable wayland support
     dependencies:
         @GraphicsLibraries-Main:Wayland-Protocols>=0.0.0
-    kernelDependencies:
-
-UNIQUEDEPENDENCIES
-OPTIONGROUPS
-ALLOWCODEPENDENCIES

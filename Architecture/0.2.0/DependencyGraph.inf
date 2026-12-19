@@ -1,13 +1,13 @@
 FORMATVERSION
     1
 INFORMATIONCHECKSUM
-    c9eee330c1f8204b2c1bc91f382c687546a2e309f721bce2ac7d344de448c0f12ad42115c27254f938f311fa3e276da29fb78f9032a8da76549c05ffb4efd950
+    261ca0d8bf3d779f47e90a0839502324ad060be97a299e2aa7af7d9ed544a5f26c90e2316abe5ed5cb58999624f720d866d86426f9ccbd22b30edef24b76af7e
 INDEX
     id: 0
     port: Components-Main
     name: Architecture
     version: 0.2.0
-    checksum: c9eee330c1f8204b2c1bc91f382c687546a2e309f721bce2ac7d344de448c0f12ad42115c27254f938f311fa3e276da29fb78f9032a8da76549c05ffb4efd950
+    checksum: 261ca0d8bf3d779f47e90a0839502324ad060be97a299e2aa7af7d9ed544a5f26c90e2316abe5ed5cb58999624f720d866d86426f9ccbd22b30edef24b76af7e
     branches:
         option: ""
         offset: 0
@@ -16,7 +16,7 @@ INDEX
     port: ArchitectureComponents-Main
     name: X86
     version: 0.2.0
-    checksum: 33308251fad88230c3ee746068f45e685be91fecaca4ad943319267d9cbd3d427eca8629ef209abd16a8aeba5ccfd09bb06cc95f818117afae5bdafd197534d3
+    checksum: 7949895c94feb04a8540cbbd8334ba3982899fc0525c41efc02e3312ee16ff9e32f630cd21415a77a148c02310f8e3d6a0f32b64918b0fe5e2d707fe715efe05
     branches:
 BRANCHES
     software: @ArchitectureComponents-Main:X86
