@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/Language
 DEPENDENCIES
-        @Components-Main:C-Library>=0.0.0
+    @Components-Main:C-Library>=0.0.0
 OPTIONS
     name: English
     description: Enable english support

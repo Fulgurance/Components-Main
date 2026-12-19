@@ -1,13 +1,13 @@
 FORMATVERSION
     1
 INFORMATIONCHECKSUM
-    261ca0d8bf3d779f47e90a0839502324ad060be97a299e2aa7af7d9ed544a5f26c90e2316abe5ed5cb58999624f720d866d86426f9ccbd22b30edef24b76af7e
+    211e0f3cbdaddba3397ef284b8391994f2630f79ad101da3aef2cf04acbeb742de13f09256ade80544baafe15ba2efba4cb6c499d57fedc3a2dd8bd7677dcb2e
 INDEX
     id: 0
     port: Components-Main
     name: Architecture
     version: 0.2.0
-    checksum: 261ca0d8bf3d779f47e90a0839502324ad060be97a299e2aa7af7d9ed544a5f26c90e2316abe5ed5cb58999624f720d866d86426f9ccbd22b30edef24b76af7e
+    checksum: 211e0f3cbdaddba3397ef284b8391994f2630f79ad101da3aef2cf04acbeb742de13f09256ade80544baafe15ba2efba4cb6c499d57fedc3a2dd8bd7677dcb2e
     branches:
         option: ""
         offset: 0

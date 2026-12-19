@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/Timezone
 DEPENDENCIES
-        @SystemTimezones-Main:Tzdata>=0.0.0-20231221
+    @SystemTimezones-Main:Tzdata>=0.0.0-20231221
 OPTIONS
     name: Europe
     description: Enable europe support

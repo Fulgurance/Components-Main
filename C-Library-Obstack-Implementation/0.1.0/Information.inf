@@ -11,10 +11,8 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/C-Library-Obstack-implementation
 DEPENDENCIES
-        if component("@Components-Main:C-Library") selected "@ProgrammingTools-Main:Glibc"
-            @ProgrammingTools-Main:Glibc>=0.0.0
-        end
+    C-Library = Glibc ?
+        @ProgrammingTools-Main:Glibc>=0.0.0
 
-        if component("@Components-Main:C-Library") selected "@ProgrammingTools-Main:Musl"
-            @ProgrammingTools-Main:Musl-Obstack>=0.0.0
-        end
+    C-Library = Musl ?
+        @ProgrammingTools-Main:Musl-Obstack>=0.0.0

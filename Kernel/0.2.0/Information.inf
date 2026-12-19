@@ -11,7 +11,7 @@ DESCRIPTION
 WEBSITE
     https://github.com/Fulgurance/SystemBase-Main/tree/master/Kernel
 DEPENDENCIES
-        @Components-Main:Kernel-Sources>=0.0.0
-        @BaseLibraries-Main:Libelf>=0.0.0
-        @Utilities-Main:Bc>=0.0.0
-        @Archivers-Main:Cpio>=0.0.0
+    @Components-Main:Kernel-Sources>=0.0.0
+    @BaseLibraries-Main:Libelf>=0.0.0
+    @Utilities-Main:Bc>=0.0.0
+    @Archivers-Main:Cpio>=0.0.0
