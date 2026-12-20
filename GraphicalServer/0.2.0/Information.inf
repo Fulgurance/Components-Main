@@ -25,3 +25,5 @@ OPTIONS
     description: Enable wayland support
     dependencies:
         @GraphicsLibraries-Main:Wayland-Protocols>=0.0.0
+ALLOWCODEPENDENCIES
+    @XorgBase-Main:Xorg-Server
