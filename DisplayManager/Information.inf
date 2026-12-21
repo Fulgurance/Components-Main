@@ -1,0 +1,8 @@
+NAME
+    DisplayManager
+DESCRIPTION
+    Selects login services for starting and managing graphical desktop sessions.
+MINIMUM
+    0
+MAXIMUM
+    unlimited

@@ -1,0 +1,8 @@
+NAME
+    Shell
+DESCRIPTION
+    Selects the command interpreters available for interactive sessions and scripts.
+MINIMUM
+    1
+MAXIMUM
+    unlimited

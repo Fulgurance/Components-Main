@@ -1,0 +1,8 @@
+NAME
+    DesktopEnvironment
+DESCRIPTION
+    Selects the desktop environments available to users during graphical sessions.
+MINIMUM
+    0
+MAXIMUM
+    unlimited

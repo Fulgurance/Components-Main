@@ -1,0 +1,10 @@
+NAME
+    Bootloader
+DESCRIPTION
+    Selects the boot manager used to start an installed kernel on the target system.
+MINIMUM
+    0
+MAXIMUM
+    1
+TYPE
+    Bootloader

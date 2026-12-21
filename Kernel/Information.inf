@@ -1,0 +1,16 @@
+NAME
+    Kernel
+DESCRIPTION
+    Selects the source tree used to build the operating system kernel and its modules.
+MINIMUM
+    1
+MAXIMUM
+    1
+TYPE
+    Kernel
+REBOOT
+    required
+DEPENDENCIES
+    @BaseLibraries-Main:Libelf>=0.0.0
+    @Utilities-Main:Bc>=0.0.0
+    @Archivers-Main:Cpio>=0.0.0

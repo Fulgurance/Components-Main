@@ -1,0 +1,24 @@
+NAME
+    Language
+DESCRIPTION
+    Selects language resources for applications and system messages on the target system.
+MINIMUM
+    1
+MAXIMUM
+    unlimited
+DEPENDENCIES
+    Component:C-Library
+TYPE
+    Language
+FILES
+    /etc/locale.conf
+PROVIDEDENVIRONMENT
+    name: LANG
+    value: ${selection}
+    operation: set
+    scope: system
+
+    name: LC_ALL
+    value: C
+    operation: set
+    scope: build

@@ -1,0 +1,8 @@
+NAME
+    GraphicalServer
+DESCRIPTION
+    Selects the display servers and protocols available to graphical applications.
+MINIMUM
+    0
+MAXIMUM
+    unlimited

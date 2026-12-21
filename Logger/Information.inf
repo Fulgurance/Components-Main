@@ -1,0 +1,8 @@
+NAME
+    Logger
+DESCRIPTION
+    Selects the logging service that collects and stores messages from system processes.
+MINIMUM
+    0
+MAXIMUM
+    1

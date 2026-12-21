@@ -1,0 +1,22 @@
+NAME
+    Architecture
+DESCRIPTION
+    Identifies the processor architecture targeted by the toolchain and system build.
+MINIMUM
+    1
+MAXIMUM
+    1
+TYPE
+    Architecture
+VALUES
+    X86
+PROVIDEDENVIRONMENT
+    name: CFLAGS
+    value: ${buildOptions}
+    operation: set
+    scope: build
+
+    name: CXXFLAGS
+    value: ${buildOptions}
+    operation: set
+    scope: build

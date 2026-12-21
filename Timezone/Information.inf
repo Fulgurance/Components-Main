@@ -1,0 +1,14 @@
+NAME
+    Timezone
+DESCRIPTION
+    Determines which regional time zone settings are available on the target system.
+MINIMUM
+    1
+MAXIMUM
+    1
+DEPENDENCIES
+    @SystemTimezones-Main:Tzdata>=0.0.0-20231221
+TYPE
+    Timezone
+FILES
+    /etc/localtime

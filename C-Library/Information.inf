@@ -1,0 +1,14 @@
+NAME
+    C-Library
+DESCRIPTION
+    Selects the C standard library and runtime used by programs on the target system.
+MINIMUM
+    1
+MAXIMUM
+    1
+TYPE
+    C-Library
+CRITICAL
+    true
+REBOOT
+    recommended

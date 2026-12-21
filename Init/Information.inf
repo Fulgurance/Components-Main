@@ -1,0 +1,8 @@
+NAME
+    Init
+DESCRIPTION
+    Determines which init system starts and supervises services during system startup.
+MINIMUM
+    1
+MAXIMUM
+    1

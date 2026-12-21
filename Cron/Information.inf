@@ -1,0 +1,8 @@
+NAME
+    Cron
+DESCRIPTION
+    Selects a scheduler for recurring jobs and automated system maintenance tasks.
+MINIMUM
+    0
+MAXIMUM
+    1

@@ -1,0 +1,8 @@
+NAME
+    WindowManager
+DESCRIPTION
+    Controls which window managers can arrange and display application windows.
+MINIMUM
+    0
+MAXIMUM
+    unlimited
