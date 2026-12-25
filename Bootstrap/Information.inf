@@ -1,0 +1,12 @@
+NAME
+    Bootstrap
+DESCRIPTION
+    Manages the construction of the target system and its native toolchain.
+MINIMUM
+    1
+MAXIMUM
+    1
+HIDDEN
+    true
+SELECTION
+    automatic
