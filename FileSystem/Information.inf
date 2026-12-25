@@ -1,8 +1,19 @@
 NAME
     FileSystem
 DESCRIPTION
-    Selects the tools used to format, maintain and inspect the supported file systems.
+    Selects filesystem support for the target system.
 MINIMUM
-    1
+    0
 MAXIMUM
     unlimited
+TYPE
+    FileSystem
+VALUES
+    Ext4
+    Fat32
+    Btrfs
+    Xfs
+    F2fs
+    Bcachefs
+    Ntfs
+    Squashfs
