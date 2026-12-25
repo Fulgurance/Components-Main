@@ -6,6 +6,8 @@ MINIMUM
     1
 MAXIMUM
     unlimited
+DEFAULT
+    true
 DEPENDENCIES
     Component:C-Library
 TYPE
