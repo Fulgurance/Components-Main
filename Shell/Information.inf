@@ -8,3 +8,5 @@ MAXIMUM
     unlimited
 DEFAULT
     true
+DEFAULTSELECTION
+    @Shells-Main:Bash

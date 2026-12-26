@@ -8,6 +8,8 @@ MAXIMUM
     unlimited
 DEFAULT
     true
+DEFAULTSELECTION
+    en_GB.UTF-8
 DEPENDENCIES
     Component:C-Library
 TYPE

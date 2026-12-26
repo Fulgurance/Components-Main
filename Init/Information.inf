@@ -6,3 +6,5 @@ MINIMUM
     1
 MAXIMUM
     1
+DEFAULTSELECTION
+    @InitSystems-Main:Openrc

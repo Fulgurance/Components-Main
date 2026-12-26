@@ -6,6 +6,8 @@ MINIMUM
     1
 MAXIMUM
     1
+DEFAULTSELECTION
+    UTC
 DEPENDENCIES
     @SystemTimezones-Main:Tzdata>=0.0.0-20231221
 TYPE

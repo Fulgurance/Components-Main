@@ -6,6 +6,8 @@ MINIMUM
     1
 MAXIMUM
     1
+DEFAULTSELECTION
+    @ProgrammingTools-Main:Glibc
 TYPE
     C-Library
 CRITICAL
