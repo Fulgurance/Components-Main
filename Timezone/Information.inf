@@ -9,7 +9,7 @@ MAXIMUM
 DEFAULTSELECTION
     UTC
 DEPENDENCIES
-    @SystemTimezones-Main:Tzdata>=0.0.0-20231221
+    @SystemTimezones-Main:Tzdata
 TYPE
     Timezone
 FILES

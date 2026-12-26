@@ -13,6 +13,6 @@ TYPE
 REBOOT
     required
 DEPENDENCIES
-    @BaseLibraries-Main:Libelf>=0.0.0
-    @Utilities-Main:Bc>=0.0.0
-    @Archivers-Main:Cpio>=0.0.0
+    @BaseLibraries-Main:Libelf
+    @Utilities-Main:Bc
+    @Archivers-Main:Cpio
