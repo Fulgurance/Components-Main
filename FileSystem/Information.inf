@@ -10,10 +10,17 @@ TYPE
     FileSystem
 VALUES
     Ext4
+
     Fat32
+
     Btrfs
+
     Xfs
+
     F2fs
+
     Bcachefs
+
     Ntfs
+
     Squashfs

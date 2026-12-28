@@ -14,5 +14,7 @@ REBOOT
     required
 DEPENDENCIES
     @BaseLibraries-Main:Libelf
+
     @Utilities-Main:Bc
+
     @Archivers-Main:Cpio
