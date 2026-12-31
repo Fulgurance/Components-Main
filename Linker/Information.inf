@@ -1,0 +1,10 @@
+NAME
+    Linker
+DESCRIPTION
+    Choose the preferred linker for future native builds. Compatibility restrictions apply per package.
+MINIMUM
+    1
+MAXIMUM
+    1
+DEFAULTSELECTION
+    @ProgrammingTools-Main:Binutils
