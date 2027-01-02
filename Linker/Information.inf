@@ -1,10 +1,10 @@
 NAME
     Linker
 DESCRIPTION
-    Choose the preferred linker for future native builds. Compatibility restrictions apply per package.
+    Automatic uses each package’s compatible recommendation. An explicit choice takes priority when allowed.
 MINIMUM
     1
 MAXIMUM
     1
 DEFAULTSELECTION
-    @ProgrammingTools-Main:Wild
+    Automatic
